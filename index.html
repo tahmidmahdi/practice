@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Weather App</h1>
+
+      <form id="weatherForm">
+        <input
+          type="text"
+          id="locationInput"
+          placeholder="Enter a city..."
+          required
+        />
+        <button type="submit" id="searchButton">Search</button>
+      </form>
+
+      <div>
+        <p id="latitude"></p>
+        <p id="longitude"></p>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
